@@ -1,0 +1,1 @@
+<center><div style:"float:left;">Designed and developed by Parvateesam K@ <a href="http://mjtech.in" target="_blank">MJ Technologies</a></div><div style:"float:right;">Online Library System</div></center>
